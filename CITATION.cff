@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Edge AI backbone study for handheld weapon detection in video surveillance: linear-attention and hybrid vision transformers versus the YOLOv8 family"
+message: "If you use this code, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Tiemani Komnang
+    given-names: Yves Landry
+    affiliation: "Harrisburg University of Science and Technology"
+    email: ytiemani@my.harrisburgu.edu
+  - family-names: Berardini
+    given-names: Daniele
+    affiliation: "Italian Institute of Technology"
+    email: daniele.berardini@iit.it
+  - family-names: Bellur
+    given-names: Srikar
+    affiliation: "Harrisburg University of Science and Technology"
+    email: sbellur@harrisburgu.edu
+repository-code: "https://github.com/landrytiemani/LinearAttention-Weapon-Detection-EdgeAI"
+keywords:
+  - edge artificial intelligence
+  - vision transformer
+  - linear attention
+  - weapon detection
+  - video surveillance
+  - convolutional neural network
+  - object detection
+  - benchmark
+license: MIT
+preferred-citation:
+  type: article
+  title: "Edge AI backbone study for handheld weapon detection in video surveillance: linear-attention and hybrid vision transformers versus the YOLOv8 family"
+  authors:
+    - family-names: Tiemani Komnang
+      given-names: Yves Landry
+    - family-names: Berardini
+      given-names: Daniele
+    - family-names: Bellur
+      given-names: Srikar
+  year: 2026
+  journal: "arXiv preprint"
+  notes: "arXiv ID to appear"
